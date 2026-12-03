@@ -1,0 +1,65 @@
+# Pwn College — Web Security Labs
+
+A practical cybersecurity learning repository documenting web application security challenges, source-code analysis, vulnerability testing, and remediation.
+
+## About This Repository
+
+This repository contains hands-on exercises completed through pwn.college, with a focus on understanding how web application vulnerabilities arise and how developers can prevent them.
+
+The goal is to build practical skills in application security and web penetration testing.
+
+## Learning Areas
+
+| Topic | Progress |
+|---|---|
+| Introduction | In progress |
+| Authentication and Access Control | In progress |
+| Cross-Site Scripting (XSS) | Not started |
+| DOM Clobbering | Not started |
+| Denial of Service | Not started |
+| Server-Side Exploitation | Not started |
+
+## Completed Challenges
+
+### Authentication and Access Control
+
+- **To Whom It May Concern**
+  - Investigated authentication and authorization weaknesses.
+  - Identified unauthorized mailbox access through a user-controlled URL parameter.
+  - Analyzed the vulnerable Flask route and database query.
+  - Documented the root cause, security impact, and remediation.
+
+See: [Challenge Documentation](authentication-and-access-control/to-whom-it-may-concern/README.md)
+
+## Methodology
+
+Each challenge is documented using the following approach:
+
+1. Understand the vulnerability.
+2. Inspect application behavior and source code.
+3. Identify the root cause.
+4. Test within the authorized lab environment.
+5. Assess security impact.
+6. Recommend remediation.
+7. Document evidence and lessons learned.
+
+## Tools and Technologies
+
+- Linux / Parrot OS
+- Python
+- Flask
+- SQLite
+- cURL
+- Firefox Developer Tools
+- Git and GitHub
+
+## Disclaimer
+
+All testing documented in this repository is conducted within authorized educational environments, including pwn.college.
+
+This repository is intended for cybersecurity education and defensive security research.
+
+## Author
+
+**Cyber Zulka**
+
