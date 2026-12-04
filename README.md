@@ -31,6 +31,14 @@ The goal is to build practical skills in application security and web penetratio
 
 See: [Challenge Documentation](authentication-and-access-control/to-whom-it-may-concern/README.md)
 
+- **Bring Your Own Cookie**
+  - Analyzed cookie-based authentication.
+  - Identified a forgeable session cookie.
+  - Demonstrated unauthorized administrator mailbox access by modifying the cookie.
+  - Documented the root cause, impact, and remediation.
+
+See: [Challenge Documentation](authentication-and-access-control/bring-your-own-cookie/README.md)
+
 ## Methodology
 
 Each challenge is documented using the following approach:
