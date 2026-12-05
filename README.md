@@ -16,7 +16,7 @@ The goal is to build practical skills in application security and web penetratio
 | Authentication and Access Control | In progress |
 | Cross-Site Scripting (XSS) | Not started |
 | DOM Clobbering | Not started |
-| Denial of Service | Not started |
+| Denial of Service | In progress |
 | Server-Side Exploitation | Not started |
 
 ## Completed Challenges
@@ -31,6 +31,17 @@ The goal is to build practical skills in application security and web penetratio
 
 See: [Challenge Documentation](authentication-and-access-control/to-whom-it-may-concern/README.md)
 
+### Denial of Service
+
+- **Single-Threaded**
+  - Investigated a Slow HTTP Header DoS vulnerability.
+  - Analyzed Gunicorn's single synchronous worker configuration.
+  - Examined Nginx, Flask and the monitoring system.
+  - Demonstrated how one incomplete request could make the application unavailable.
+  - Documented the root cause, impact and recommended remediation.
+
+See: [Challenge Documentation](denial-of-service/single-threaded/README.md)
+
 - **Bring Your Own Cookie**
   - Analyzed cookie-based authentication.
   - Identified a forgeable session cookie.
@@ -38,6 +49,7 @@ See: [Challenge Documentation](authentication-and-access-control/to-whom-it-may-
   - Documented the root cause, impact, and remediation.
 
 See: [Challenge Documentation](authentication-and-access-control/bring-your-own-cookie/README.md)
+
 
 ## Methodology
 
