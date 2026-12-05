@@ -147,6 +147,9 @@ The connection was deliberately kept open.
 
 The only synchronous Gunicorn worker remained occupied waiting for the remainder of the request headers.
 
+[openssl s_client -quiet -connect app.internal:443 -servername app.internal]
+
+
 ### Observed result
 
 The monitoring application repeatedly requested:
